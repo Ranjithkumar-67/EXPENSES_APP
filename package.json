@@ -1,0 +1,32 @@
+{
+  "name": "rk-1",
+  "main": "expo-router/entry",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "expo start --tunnel",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.12",
+    "@types/react": "~19.1.10",
+    "expo": "~54.0.25",
+    "expo-router": "~6.0.15",
+    "expo-status-bar": "~3.0.8",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-native": "0.81.5",
+    "react-native-gesture-handler": "^2.29.1",
+    "react-native-web": "^0.21.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@eslint/eslintrc": "^3.3.3",
+    "@eslint/js": "^9.39.1",
+    "@typescript-eslint/eslint-plugin": "^8.49.0",
+    "@typescript-eslint/parser": "^8.49.0",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}
